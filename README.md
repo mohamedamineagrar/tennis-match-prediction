@@ -1,3 +1,20 @@
+# Tennis Match Prediction
+
+This project explores ATP singles match prediction with logistic regression, XGBoost, and LightGBM. The [training notebook](model_training.ipynb) records the modeling experiments. The [Streamlit app](app.py) uses a saved LightGBM model to show a predicted winner and estimated win probability from manually entered player and match details.
+
+## Run the Streamlit app
+
+From the repository root, install the app dependencies and start Streamlit:
+
+```bash
+python -m pip install streamlit pandas joblib lightgbm scikit-learn
+python -m streamlit run app.py
+```
+
+Enter rankings, ranking points, ages, and days since the last match for two players, then choose the surface, tournament level, and date. The app model was evaluated on a shuffled split. See [Recorded results](#recorded-results) for the chronological experiments and [Limitations and next steps](#limitations-and-next-steps) for known issues.
+
+## Dataset
+
 | Stage | Recorded size |
 | --- | --- |
 | Combined input | 968,048 rows, 81 columns |
